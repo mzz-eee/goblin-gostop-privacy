@@ -5,7 +5,7 @@ title: Privacy Policy — Goblin Go-Stop
 
 # Privacy Policy — Goblin Go-Stop: Single Player
 
-**Effective date** `2026-12-06`
+**Effective date** `2026-12-30`
 
 **Privacy contact** mzz@kakao.com
 
@@ -24,6 +24,7 @@ The game saves your progress, settings, and current match on your device. Sectio
 | Google AdMob | Advertising ID and other device identifiers, IP address that may be used to estimate approximate location, app and ad interactions such as launches, taps and video views, and diagnostics such as performance information and crash logs. | Deliver and measure rewarded and interstitial ads, analyze performance, and prevent fraud. |
 | Google User Messaging Platform (UMP) | Consent status and choices about how data can be used for ads. | Present and apply privacy choices where available. |
 | Firebase Analytics | When collection is enabled, Google receives gameplay and settings events such as match starts and finishes, tutorial steps, and the display language (English or Korean), including changes to that setting. These events can be associated with an app instance ID, device and app information, and approximate region. | Understand how players use the game and improve it. |
+| Firebase Analytics | When analytics is enabled, the game reports successful **Remove Ads** purchases and the product ID to Google. It also reports whether you have this feature, including when you restore it. Automatic purchase measurement may also include price, total value, currency, and quantity. | Measure purchases and understand how players use paid features. |
 | Google Play Billing | Google processes the purchase of **Remove Ads**. The app uses the purchase status to unlock and restore the feature. Google handles payment details. | Process the purchase and restore access. |
 
 The app does not ask for precise location, contacts, photos, or microphone access. If you email us, we receive your email address and the information you include so we can respond.
